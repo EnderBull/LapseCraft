@@ -1,0 +1,14 @@
+/.cache/
+/.worktrees/
+/target/
+**/__pycache__/
+/.venv/
+/samples/
+/outputs/
+/models/
+*.dng
+*.DNG
+*.xmp
+*.XMP
+*.log
+Thumbs.db
